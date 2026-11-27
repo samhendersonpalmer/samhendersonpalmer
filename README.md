@@ -1,4 +1,4 @@
-I am a former sports-scientist-who-wasn't-into-sport turned statistician + data scientist with a particular interest in the use and misuse of science, statistics and artificial intelligence.
+I am a former 'sports-scientist-who-wasn't-into-sport' turned statistician + data scientist with a particular interest in the use and misuse of science, statistics and artificial intelligence.
 
 Trying to make open-source tools that help people make better decisions à la [OpenCare](https://github.com/samhendersonpalmer/OpenCareDashboard) and [AllergyScanner](https://github.com/samhendersonpalmer/ocr-ingredients-checker).
 
